@@ -189,3 +189,6 @@ footer .logo{display:inline-block;color:#fff;margin-bottom:10px}
 #kiwify-upsell-cancel-trigger-jtSPSzo{text-align:center;cursor:pointer;color:var(--m)!important;font-weight:600;font-size:15px!important;text-decoration:underline;padding:12px;font-family:inherit!important}
 .upsell-1clique{font-family:inherit;font-size:14px;color:var(--g)}
 .upsell-1clique>div:not([id]){text-decoration:none}
+.upsell-1clique>div:not([id]),.upsell-1clique>div:not([id]) *{text-decoration:none!important;font-family:inherit!important}
+.upsell-1clique>div:not([id]){width:100%!important;text-align:center}
+.upsell-1clique select{width:100%!important;max-width:100%!important;font-size:15px!important;padding:10px 12px!important;border-radius:10px!important}
