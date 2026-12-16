@@ -4,28 +4,48 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#12352E">
 <title>Seu pedido está confirmado</title>
 <link rel="stylesheet" href="../estilo.css">
 </head>
 <body>
-<section class="hero"><div class="wrap">
-  <div class="kicker">Pedido confirmado</div>
-  <h1>Espera, seu pedido está confirmado. Falta uma peça: o preço.</h1>
-  <p class="lead">Com a CBS em vigor, o preço que você cobra hoje pode não fechar a conta em 2027.</p>
-</div></section>
-<section><div class="wrap">
-  <h2>Kit Preço e Nota 2027</h2>
-  <ul class="lista">
-    <li>Calculadora de preço que mostra seu novo preço em 2 minutos</li>
-    <li>5 mensagens prontas para avisar clientes e fornecedores</li>
-    <li>Roteiro de 30 minutos para a conversa com o seu contador</li>
-  </ul>
-  <p style="margin-top:18px"><b>Só nesta página: R$ 67, com acesso na hora.</b></p>
+<header class="topbar"><div class="wrap">
+  <span class="logo">Reforma <span>MEI</span></span>
+</div></header>
 
-  <!-- Botão "Sim" leva ao checkout do Kit na Kiwify. Para upsell de 1 clique, troque estas duas linhas
-       pelo código do "Gerador de upsell" do Guia (já configurado lá: Kit, recusa vai para /oferta-calculadora/). -->
-  <a class="btn" href="https://pay.kiwify.com.br/jtSPSzo">Sim, quero o kit por R$ 67</a>
-  <a class="btn ghost" href="../oferta-calculadora/">Não, obrigado</a>
+<section class="hero"><div class="wrap upsell-grid">
+  <div>
+    <div class="steps"><span class="ok">✓ Guia comprado</span><span class="now">2. Oferta especial</span></div>
+    <span class="kicker">Pedido confirmado</span>
+    <h1>Espera, seu pedido está confirmado. <em>Falta uma peça: o preço.</em></h1>
+    <p class="lead">Com a CBS em vigor, o preço que você cobra hoje pode não fechar a conta em 2027.</p>
+  </div>
+  <div class="stack">
+    <img class="s1" src="../img/kit-capa.jpg" width="640" height="905" alt="Capa do Kit Preço e Nota 2027">
+    <img class="s3" src="../img/kit-mensagens.jpg" width="520" height="735" alt="Página com as mensagens prontas">
+    <img class="s2" src="../img/calculadora.jpg" width="1000" height="760" alt="Calculadora de preço com um exemplo preenchido">
+  </div>
 </div></section>
-<footer><div class="wrap">Conteúdo educativo, não substitui orientação contábil.<br>Reforma MEI · <a href="mailto:contato@reformamei.com.br">contato@reformamei.com.br</a></div></footer>
+
+<section><div class="wrap narrow">
+  <div class="offer-box">
+    <span class="ribbon">Só nesta página</span>
+    <h2 style="margin-top:6px">Kit Preço e Nota 2027</h2>
+    <ul class="items">
+      <li><div><b>Calculadora de preço</b><span>Mostra seu novo preço em 2 minutos</span></div></li>
+      <li><div><b>5 mensagens prontas</b><span>Para avisar clientes e fornecedores</span></div></li>
+      <li><div><b>Roteiro de 30 minutos</b><span>Para a conversa com o seu contador</span></div></li>
+    </ul>
+    <div class="price">
+      <div class="from">Só nesta página, com acesso na hora</div>
+      <div class="val"><sup>R$</sup>67</div>
+      <!-- Botão "Sim" leva ao checkout do Kit na Kiwify. Para upsell de 1 clique, troque estas duas linhas
+           pelo código do "Gerador de upsell" do Guia (já configurado lá: Kit, recusa vai para /oferta-calculadora/). -->
+      <a class="btn" href="https://pay.kiwify.com.br/jtSPSzo">Sim, quero o kit por R$ 67</a>
+      <a class="btn ghost" href="../oferta-calculadora/">Não, obrigado</a>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">Conteúdo educativo, não substitui orientação contábil.<br><p>Reforma MEI · <a href="mailto:contato@reformamei.com.br">contato@reformamei.com.br</a></p></div></footer>
 </body></html>
