@@ -41,10 +41,11 @@
     <div class="price">
       <div class="from">Só nesta página, com acesso na hora</div>
       <div class="val"><sup>R$</sup>67</div>
-      <!-- Botão "Sim" leva ao checkout do Kit na Kiwify. Para upsell de 1 clique, troque estas duas linhas
-           pelo código do "Gerador de upsell" do Guia (já configurado lá: Kit, recusa vai para /oferta-calculadora/). -->
-      <a class="btn" href="https://pay.kiwify.com.br/jtSPSzo">Sim, quero o kit por R$ 67</a>
-      <a class="btn ghost" href="../oferta-calculadora/">Não, obrigado</a>
+      <!-- Upsell de 1 clique da Kiwify (Gerador de upsell do Guia): aceitar compra o Kit, recusar leva para /oferta-calculadora/ -->
+      <div id="kiwify-upsell-jtSPSzo" class="upsell-1clique" data-upsell-url="" data-downsell-url="https://reformamei.com.br/oferta-calculadora/" style="--kiwify-upsell-accept-bg:#e9a23b;--kiwify-upsell-accept-color:#0f2a22">
+        <button id="kiwify-upsell-trigger-jtSPSzo">Sim, quero o kit por R$ 67</button>
+        <div id="kiwify-upsell-cancel-trigger-jtSPSzo">Não, obrigado</div>
+      </div><script src="https://snippets.kiwify.com/upsell-v2/upsell.min.js"></script>
     </div>
   </div>
 </div></section>

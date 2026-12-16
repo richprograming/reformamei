@@ -182,3 +182,8 @@ footer .logo{display:inline-block;color:#fff;margin-bottom:10px}
 }
 @media(min-width:1000px){.g4{grid-template-columns:repeat(4,1fr)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* Upsell de 1 clique da Kiwify, no visual dos botões da página */
+.upsell-1clique{margin-top:20px;display:flex;flex-direction:column;align-items:stretch;gap:4px}
+.upsell-1clique button{display:flex!important;align-items:center;justify-content:center;width:100%!important;border:0!important;cursor:pointer;font-family:inherit!important;background:linear-gradient(180deg,#f6c45f 0,var(--a) 55%,var(--a2) 100%)!important;color:var(--g)!important;font-weight:800!important;font-size:19px!important;line-height:1.25!important;padding:19px 26px!important;border-radius:14px!important;box-shadow:0 10px 24px rgba(242,181,68,.35),inset 0 -3px 0 rgba(0,0,0,.08)!important;transition:transform .15s}
+.upsell-1clique button:hover{transform:translateY(-2px)}
+.upsell-1clique>div{text-align:center;cursor:pointer;color:var(--m)!important;font-weight:600;font-size:15px!important;text-decoration:underline;padding:12px;font-family:inherit!important}
