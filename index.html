@@ -279,8 +279,9 @@ src="https://www.facebook.com/tr?id=30515189561400516&ev=PageView&noscript=1"
   if(tick()){var iv=setInterval(function(){if(!tick())clearInterval(iv)},1000)}
 })();
 (function(){
-  var alvo=new Date('2027-01-01T00:00:00-03:00'),d=Math.ceil((alvo-new Date())/864e5),el=document.getElementById('contagem');
-  if(d>1)el.innerHTML='Faltam <b>'+d+' dias</b> para a reforma começar';
+  var alvo=new Date('2027-01-01T00:00:00-03:00'),ms=alvo-new Date(),d=Math.floor(ms/864e5),el=document.getElementById('contagem');
+  if(ms>0&&d<1)el.innerHTML='Falta <b>menos de 1 dia</b> para a reforma começar';
+  else if(d>1)el.innerHTML='Faltam <b>'+d+' dias</b> para a reforma começar';
   else if(d===1)el.innerHTML='Falta <b>1 dia</b> para a reforma começar';
   else el.innerHTML='A reforma <b>já começou</b> em 1º de janeiro';
   var s=document.getElementById('sticky'),h=document.querySelector('.hero');
