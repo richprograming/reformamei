@@ -192,3 +192,28 @@ footer .logo{display:inline-block;color:#fff;margin-bottom:10px}
 .upsell-1clique>div:not([id]),.upsell-1clique>div:not([id]) *{text-decoration:none!important;font-family:inherit!important}
 .upsell-1clique>div:not([id]){width:100%!important;text-align:center}
 .upsell-1clique select{width:100%!important;max-width:100%!important;font-size:15px!important;padding:10px 12px!important;border-radius:10px!important}
+
+/* preço de lançamento e contagem regressiva */
+.promobar{background:var(--a);color:var(--g);font-size:14px;font-weight:600;position:relative;z-index:21}
+.promobar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 14px;padding-top:8px;padding-bottom:8px;text-align:center}
+.cd{display:inline-flex;gap:6px}
+.cd span{display:inline-flex;flex-direction:column;align-items:center;min-width:40px;background:var(--g);color:#fff;border-radius:8px;padding:3px 6px;font-size:10px;line-height:1.2;text-transform:uppercase;letter-spacing:.05em}
+.cd b{font-size:17px;font-variant-numeric:tabular-nums;letter-spacing:0;color:var(--a)}
+.cd.big{gap:8px;justify-content:center}
+.cd.big span{min-width:58px;padding:8px 6px;font-size:11px;border-radius:12px}
+.cd.big b{font-size:28px}
+.cd.light span{background:rgba(255,255,255,.1);border:1px solid rgba(242,181,68,.45)}
+.final .cd{margin-top:22px}
+.anchor{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin-bottom:12px;color:#ffe2a6;font-weight:600;font-size:15px}
+.anchor s{opacity:.7;font-size:18px}
+.anchor b{color:var(--a);font-size:26px}
+.price .from s{color:#b0473a}
+.offer-cd{margin-top:18px;padding-top:16px;border-top:1px dashed rgba(18,53,46,.25)}
+.oc-t{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#b0473a;margin-bottom:8px}
+.oc-n{font-size:14px;color:var(--m);margin-top:8px}
+.hook{background:var(--c)}
+.g3{display:grid;gap:18px}
+.hook .n{width:34px;height:34px;border-radius:50%;background:var(--g);color:var(--a);font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.hook-cta{margin-top:26px;font-weight:700;color:var(--g);font-size:19px}
+.stickybar .p i{font-style:normal;font-weight:700;color:#b0473a;font-variant-numeric:tabular-nums}
+@media(min-width:760px){.g3{grid-template-columns:repeat(3,1fr)}.promobar{font-size:15px}}
